@@ -6,86 +6,14 @@
     "lat": -19.860567,
     "lon": 148.094333
   },
-  "recordedAt": "2026-12-08T18:00:00Z",
-  "generatedAt": "2026-12-08T19:12:30Z",
+  "recordedAt": "2026-12-08T21:00:00Z",
+  "generatedAt": "2026-12-08T22:05:33Z",
   "sourcePage": "https://www.qld.gov.au/environment/coasts-waterways/beach/monitoring/waves-sites/abbot-point",
   "dataSource": "https://www.data.qld.gov.au/dataset/coastal-data-system-near-real-time-wave-data",
   "retrievedFrom": "https://apps.des.qld.gov.au/data-sets/waves/wave-7dayopdata.csv",
   "measurement": "Observed significant wave height (Hs), not isolated swell or a forecast",
   "license": "CC BY 4.0 (State of Queensland)",
   "observations": [
-    {
-      "time": "2026-12-07T10:20:00Z",
-      "hs": 0.85,
-      "hmax": 1.39,
-      "tp": 4.7,
-      "direction": 94,
-      "sst": 28.7
-    },
-    {
-      "time": "2026-12-07T10:40:00Z",
-      "hs": 0.8,
-      "hmax": 1.39,
-      "tp": 4.4,
-      "direction": 92,
-      "sst": 28.7
-    },
-    {
-      "time": "2026-12-07T11:00:00Z",
-      "hs": 0.81,
-      "hmax": 1.48,
-      "tp": 4.3,
-      "direction": 90,
-      "sst": 28.7
-    },
-    {
-      "time": "2026-12-07T11:20:00Z",
-      "hs": 0.76,
-      "hmax": 1.39,
-      "tp": 4.3,
-      "direction": 93,
-      "sst": 28.7
-    },
-    {
-      "time": "2026-12-07T11:40:00Z",
-      "hs": 0.81,
-      "hmax": 1.37,
-      "tp": 4.1,
-      "direction": 87,
-      "sst": 28.8
-    },
-    {
-      "time": "2026-12-07T12:00:00Z",
-      "hs": 0.75,
-      "hmax": 1.46,
-      "tp": 4.3,
-      "direction": 92,
-      "sst": 28.8
-    },
-    {
-      "time": "2026-12-07T12:20:00Z",
-      "hs": 0.7,
-      "hmax": 1.02,
-      "tp": 4.5,
-      "direction": 87,
-      "sst": 28.7
-    },
-    {
-      "time": "2026-12-07T12:40:00Z",
-      "hs": 0.73,
-      "hmax": 1.29,
-      "tp": 4.3,
-      "direction": 93,
-      "sst": 28.7
-    },
-    {
-      "time": "2026-12-07T13:00:00Z",
-      "hs": 0.75,
-      "hmax": 1.23,
-      "tp": 4.4,
-      "direction": 89,
-      "sst": 28.7
-    },
     {
       "time": "2026-12-07T13:20:00Z",
       "hs": 0.7,
@@ -781,6 +709,78 @@
       "tp": 4.4,
       "direction": 86,
       "sst": 28.7
+    },
+    {
+      "time": "2026-12-08T18:20:00Z",
+      "hs": 0.57,
+      "hmax": 0.96,
+      "tp": 4.8,
+      "direction": 89,
+      "sst": 28.6
+    },
+    {
+      "time": "2026-12-08T18:40:00Z",
+      "hs": 0.59,
+      "hmax": 1.15,
+      "tp": 4.1,
+      "direction": 86,
+      "sst": 28.6
+    },
+    {
+      "time": "2026-12-08T19:00:00Z",
+      "hs": 0.54,
+      "hmax": 0.88,
+      "tp": 4.7,
+      "direction": 86,
+      "sst": 28.6
+    },
+    {
+      "time": "2026-12-08T19:20:00Z",
+      "hs": 0.52,
+      "hmax": 0.76,
+      "tp": 4.7,
+      "direction": 91,
+      "sst": 28.6
+    },
+    {
+      "time": "2026-12-08T19:40:00Z",
+      "hs": 0.52,
+      "hmax": 0.83,
+      "tp": 4.4,
+      "direction": 76,
+      "sst": 28.6
+    },
+    {
+      "time": "2026-12-08T20:00:00Z",
+      "hs": 0.49,
+      "hmax": 0.83,
+      "tp": 4.1,
+      "direction": 82,
+      "sst": 28.5
+    },
+    {
+      "time": "2026-12-08T20:20:00Z",
+      "hs": 0.46,
+      "hmax": 0.72,
+      "tp": 3.8,
+      "direction": 81,
+      "sst": 28.5
+    },
+    {
+      "time": "2026-12-08T20:40:00Z",
+      "hs": 0.49,
+      "hmax": 0.81,
+      "tp": 4.5,
+      "direction": 79,
+      "sst": 28.5
+    },
+    {
+      "time": "2026-12-08T21:00:00Z",
+      "hs": 0.47,
+      "hmax": 0.78,
+      "tp": 4.4,
+      "direction": 82,
+      "sst": 28.5
     }
   ]
 }
